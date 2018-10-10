@@ -1,0 +1,1 @@
+<sup>Copyright © 2018 DS Development Group. All rights reserved. • delet is licensed under the [GPL-3.0 license](https://github.com/DS-Development/delet/blob/master/LICENSE).</sup>
