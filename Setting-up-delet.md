@@ -1,5 +1,3 @@
-# Setting up delet
-
 delet doesn't require too much additional setup once it's been added to your server, but you can change a number of things to fit your server's needs. A more user-friendly UI will be available to view and edit settings on the dashboard once it has been released.
 
 >**Please note that all command examples on this page use `%` as the prefix.** The prefix may differ for you if you have changed it.
