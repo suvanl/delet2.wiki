@@ -1,4 +1,4 @@
-<p align="center"><a href="https://delet.js.org/" title="delet" target="_blank"><img src="https://vgy.me/NLt4P3.png" alt="tN5H3x.png"></a>
+<p align="center"><a href="https://delet.js.org/" title="delet" target="_blank"><img src="https://vgy.me/NLt4P3.png" alt="tN5H3x.png" width="300" height="300"></a>
 <p align ="center">
     <strong>Welcome to delet's documentation!</strong>
     <br>
