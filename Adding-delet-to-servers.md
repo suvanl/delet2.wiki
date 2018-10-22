@@ -1,5 +1,3 @@
-# Adding delet to severs
-
 If you somehow haven't realised already, the first step to getting delet set up is to actually add it to your server(s). Doing this is actually very simple,
 as you will see in the following steps.
 
