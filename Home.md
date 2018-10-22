@@ -1,7 +1,8 @@
-<p align="center"><a href="https://delet.js.org/" title="delet" target="_blank"><img src="https://vgy.me/bBmYtp.png" alt="tN5H3x.png"></a> 
-<strong>Welcome to delet's documentation!</strong>
-<br>
-Please note that these docs are currently incomplete and more content will be added as more features are rolled out to delet.
+<p align="center"><a href="https://delet.js.org/" title="delet" target="_blank"><img src="https://vgy.me/NLt4P3.png" alt="tN5H3x.png"></a>
+<p align ="center">
+    <strong>Welcome to delet's documentation!</strong>
+    <br>
+    Please note that these docs are currently incomplete and more content will be added as more features are rolled out to delet.
 </p>
 
 # Powerful. Configurable. Multipurpose.
